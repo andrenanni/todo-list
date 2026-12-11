@@ -1,4 +1,4 @@
-# 📊 Dashboard-de-tarefas
+# 📝 Todo-list
 
 Hello, world! 👋 O projeto está hospedado e pode ser acessado <a href="https://todo-list-gilt-phi-33.vercel.app" target="_blank">clicando aqui.</a>
 
